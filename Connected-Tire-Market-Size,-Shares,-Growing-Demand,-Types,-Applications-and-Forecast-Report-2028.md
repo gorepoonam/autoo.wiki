@@ -53,8 +53,6 @@ Technological Developments in Ocular Inserts
 Covid-19 impact analysis
 Continuous…
 
-Related reports:
-
 About Us:
 
 Fortune Business Insights™ delivers accurate data and innovative corporate analysis, helping organizations of all sizes make appropriate decisions. We tailor novel solutions for our clients, assisting them to address various challenges distinct to their businesses. Our aim is to empower them with holistic market intelligence, providing a granular overview of the market they are operating in.
